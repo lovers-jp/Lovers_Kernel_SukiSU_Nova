@@ -21,7 +21,7 @@ Lovers Kernel SinaSU is designed for the **Pixel 11 series** and incorporates mo
 | Storage | ADIOS I/O scheduler, TMPFS support, and F2FS/EROFS fixes |
 | Networking | BBRv3, CAKE, and fq_codel support |
 | Power policy | RCU_LAZY and power-efficient workqueues |
-| Root, SUSFS and protection | Built-in SukiSU Nova, SUSFS, NoMount with UID isolation, and Baseband Guard (BBG) |
+| Root, KPM, SUSFS and protection | Built-in SukiSU Nova, KernelPatch Module (KPM) support, SUSFS, NoMount with UID isolation, and Baseband Guard (BBG) |
 
 Feature activity depends on the device, active CPUFreq governor, and runtime configuration. Schedutil controls apply to schedutil policies. CASS defaults to prioritizing valid Android vendor CPU selections, SBalance is disabled by default, and the idle QoS request is initially released. CAKE support does not automatically replace interface queues.
 
