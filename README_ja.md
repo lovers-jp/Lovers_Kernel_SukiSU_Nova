@@ -21,7 +21,7 @@ Lovers Kernel SukiSU Novaは、**Pixel 11シリーズ**を対象に、CPUスケ�
 | ストレージ | ADIOS I/Oスケジューラー、TMPFS対応、F2FS／EROFSの不具合修正 |
 | ネットワーク | BBRv3、CAKE、fq_codel対応 |
 | 電力関連 | RCU_LAZY、省電力向けworkqueue設定 |
-| root・SUSFS・保護機能 | SukiSU Nova、SUSFS、UID isolation対応NoMountの組み込み、Baseband Guard（BBG） |
+| Root・KPM・SUSFS・保護機能 | SukiSU Novaのビルトイン統合、KernelPatch Module（KPM）対応、SUSFS、UID分離対応NoMount、Baseband Guard（BBG） |
 
 実際に働く機能は、端末・使用中のCPUFreqガバナー・実行時設定によって異なります。Schedutilの設定はschedutil使用時が対象です。CASSは既定でAndroid vendor hookの有効なCPU選択を優先し、SBalanceは初期状態でOFF、idle QoSの要求は解除状態です。CAKE対応だけで通信インターフェースのキューを自動的に切り替えるわけではありません。
 
