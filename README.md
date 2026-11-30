@@ -1,4 +1,4 @@
-# Lovers_Kernel_SukiSU_Nova
+# Lovers Kernel SukiSU Nova
 
 **A custom Pixel kernel with adaptive tuning support.**
 
